@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vaname Research Monitoring System (VRMS)
 
 ## Gambaran Umum
@@ -91,3 +92,7 @@ Jangan memasukkan password ke source code atau Git. `.env` sudah diabaikan oleh 
 ## Cara Membaca Dokumentasi
 
 Mulai dari `PROJECT_SPEC.md` untuk memahami sistem, lanjutkan ke `REQUIREMENTS.md` dan `BUSINESS_RULES.md`, kemudian gunakan `DEVELOPMENT_PLAN.md` sebagai urutan persiapan implementasi. Keputusan yang belum jelas berada di `OPEN_QUESTIONS.md`.
+=======
+# vaname-research-monitoring
+Vaname Research Monitoring System (VRMS) - Web-based shrimp aquaculture research monitoring application.
+>>>>>>> 34a464cd6f438173e70dd38b05c7fa5d2f62478b
